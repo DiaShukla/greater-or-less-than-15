@@ -1,0 +1,6 @@
+n = int(input("give a random number"))
+
+if n>15:
+    print(n,"is greater than 15")
+else:
+    print(n,"is less than 15")
